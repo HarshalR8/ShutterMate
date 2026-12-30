@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Iris: shutter blades closing on a bright point. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#9BE1FF"
+        android:pathData="M63.77,60.68 L37.85,75.64 A27,27 0 0 0 63.77,79.17 Z" />
+    <path
+        android:fillColor="#5DBBFF"
+        android:pathData="M53.10,65.80 L27.19,50.84 A27,27 0 0 0 37.09,75.05 Z" />
+    <path
+        android:fillColor="#2F8CFF"
+        android:pathData="M43.33,59.12 L43.33,29.20 A27,27 0 0 0 27.32,49.87 Z" />
+    <path
+        android:fillColor="#1C5CF2"
+        android:pathData="M44.23,47.32 L70.15,32.36 A27,27 0 0 0 44.23,28.83 Z" />
+    <path
+        android:fillColor="#123BD0"
+        android:pathData="M54.90,42.20 L80.81,57.16 A27,27 0 0 0 70.91,32.95 Z" />
+    <path
+        android:fillColor="#2B78FF"
+        android:pathData="M64.67,48.88 L64.67,78.80 A27,27 0 0 0 80.68,58.13 Z" />
+    <path android:pathData="M46.2,54 a7.8,7.8 0 1 1 15.6,0 a7.8,7.8 0 1 1 -15.6,0 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:centerX="54"
+                android:centerY="54"
+                android:endColor="#002F8CFF"
+                android:gradientRadius="7.8"
+                android:startColor="#C02F8CFF"
+                android:type="radial" />
+        </aapt:attr>
+    </path>
+    <path
+        android:fillColor="#EAF8FF"
+        android:pathData="M50.8,54 a3.2,3.2 0 1 1 6.4,0 a3.2,3.2 0 1 1 -6.4,0 Z" />
+</vector>

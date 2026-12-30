@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One-colour Iris for themed icons. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M63.42,61.29 L38.16,75.87 A27,27 0 0 0 63.42,79.30 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M52.40,65.80 L27.14,51.22 A27,27 0 0 0 36.80,74.81 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M42.98,58.51 L42.98,29.35 A27,27 0 0 0 27.38,49.51 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M44.58,46.71 L69.84,32.13 A27,27 0 0 0 44.58,28.70 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M55.60,42.20 L80.86,56.78 A27,27 0 0 0 71.20,33.19 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M65.02,49.49 L65.02,78.65 A27,27 0 0 0 80.62,58.49 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50.2,54 a3.8,3.8 0 1 1 7.6,0 a3.8,3.8 0 1 1 -7.6,0 Z" />
+</vector>
